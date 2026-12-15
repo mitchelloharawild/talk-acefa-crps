@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "kind": "bundle",
+  "generator": "slides-hub 0.1.0",
+  "quarto": "1.10.18",
+  "rendered": "2026-12-16T09:41:58+11:00",
+  "commit": "8cfd5c463b8699a8cb04c29019b6c71470ac5e2f",
+  "documents": {
+    "index.qmd": {
+      "output": "index.html",
+      "formats": [
+        "letterbox-revealjs"
+      ]
+    }
+  },
+  "main": "index.qmd",
+  "metadata": {
+    "pagetitle": "Explaining the CRPS",
+    "author": "Mitchell O'Hara-Wild",
+    "date": "2026-11-10",
+    "citation": {
+      "type": "speech",
+      "event-title": "ACEFA Annual Meeting 2026",
+      "event-place": "Canberra, Australia"
+    },
+    "slides-hub": {
+      "slug": "acefa-crps"
+    }
+  }
+}
