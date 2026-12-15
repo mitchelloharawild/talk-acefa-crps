@@ -1,7 +1,19 @@
 project:
   type: website
+  post-render: _extensions/mitchelloharawild/slides-hub/bundle.ts
+  # Only the deck is rendered.
+  render:
+    - index.qmd
+  # theme/*.png are loaded by theme/acefa.js at runtime, which Quarto can't discover
   resources:
     - "theme/*.png"
+
+execute:
+  freeze: auto
+  echo: false
+
+filters:
+  - slides-hub
 
 website:
   title: "Explaining the CRPS"
