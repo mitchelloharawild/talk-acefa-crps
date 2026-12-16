@@ -6,7 +6,8 @@ citation:
   type: speech
   event-title: "ACEFA Annual Meeting 2026"
   event-place: "Canberra, Australia"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: acefa-crps
 from: markdown+emoji
 format: 
